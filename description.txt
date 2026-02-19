@@ -1,0 +1,2 @@
+A simple Go utility to merge multiple done-channels into one.
+
